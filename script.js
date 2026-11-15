@@ -443,7 +443,9 @@ Players join tables and compete in a series of "Higher or Lower?" style question
     }
 
     if (!project) {
-      window.location.replace('index.html#projects');
+      if (!pageId) {
+        window.location.replace('index.html#projects');
+      }
       return;
     }
 

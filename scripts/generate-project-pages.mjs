@@ -205,7 +205,7 @@ ${schema.split('\n').map(line => `    ${line}`).join('\n')}
 
   <main>
     <div class="container project-page-header">
-      <article class="project-header fade-in">
+      <article class="project-header">
         <nav class="project-breadcrumbs" aria-label="Breadcrumb">
           <ol>
             <li><a href="index.html">Portfolio</a></li>
@@ -246,7 +246,7 @@ ${externalCta}              <a href="https://discord.com/users/14819906421742634
     <p>© 2022 to <span data-current-year>2026</span> inbo · Roblox development in Luau</p>
   </footer>
 
-  <script defer src="script.js?v=20260906-1"></script>
+  <script defer src="script.js?v=20261115-2"></script>
 </body>
 </html>
 `;
