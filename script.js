@@ -106,6 +106,7 @@
      ===================================================== */
   const projectSlugs = {
     holegame: 'hole-game.html',
+    tacticalweapons: 'tactical-weapons.html',
     communitybot: '4r-community-bot.html',
     trivia: 'multiplayer-trivia.html',
     hideandseek: 'hide-and-seek.html',
@@ -151,6 +152,35 @@
 - Kill and survival scoring, winner qualification, global stats, and DataStore persistence
 
 Built in strict Luau with a modular Service / Controller architecture, reusable instances, and optimized replication between the client and server.`,
+    },
+
+    tacticalweapons: {
+      title: 'Tactical Weapon Framework',
+      category: 'Combat / Framework',
+      video: 'videos/tactical-weapons.mp4',
+      poster: 'images/tactical-weapons.webp',
+      tags: ['R6 Combat', 'Procedural Posing', 'Hitscan Engine', 'Server Auth', 'Spatial Audio', 'Luau'],
+      desc: `A competitive-ready R6 modular combat framework built for high-stakes multiplayer survival and battle royale games on Roblox. Engineered to eliminate animation desync, solve engine joint conflicts, and deliver responsive, deterministic gunplay with multi-tier spatial audio.
+
+<h3>Procedural Motor6D posing system</h3>
+• Zero-animation walk integration: programmatically zeros shoulder Transform matrices every frame in RunService.Stepped, eliminating default R6 arm swing while preserving leg walking physics
+• Dynamic posture transitions: smooth, tweened switching between high-readiness shooting, low-profile Carry 1 (low ready), and relaxed Carry 2 (chest hold), replicated to all observers
+• Frame-by-frame C0 reload sequencer: custom timeline interpreter that reads animation keyframe poses at runtime and tweens limb offsets via C0 offsets, allowing uninterrupted reloading while walking or sprinting
+
+<h3>Server-authoritative hitscan engine</h3>
+• Viewport raycasting: precise mouse viewport projection ensuring deterministic projectile trajectories aligned with crosshairs
+• Dual-layer hitbox and accessory verification: validates ray intersections against character limbs, head attachments, and Euclidean distance thresholds (< 1.6 studs from Head) for accurate one-tap headshots
+• Server exploit mitigation: authoritative server-side fire-rate validation, ammo reconciliation, reload timings, and distance checks to prevent remote spoofing
+
+<h3>3D spatial audio architecture</h3>
+• Isolated local and observer audio pipelines: instantaneous firing sound feedback for the shooter without doubling, paired with external 3D sound propagation
+• Distance-tiered sound falloff: distinct near vs. distant gunshot profiles with configurable acoustic hearing radiuses for reload and dry-fire audio
+• Dynamic pitch randomization: micro-variations on each shot to eliminate repetitive auditory fatigue
+
+<h3>Modular architecture and cross-platform UX</h3>
+• Data-driven weapon configuration (GunConfig): decoupled modules for fire rates, damage curves, spread bloom, audio assets, and visual tracer parameters
+• Unified client controller: single universal script managing all primary and secondary weapon classes
+• Touch controls ready: contextual mobile buttons for carry postures, weapon readying, and reloads`,
     },
 
     communitybot: {

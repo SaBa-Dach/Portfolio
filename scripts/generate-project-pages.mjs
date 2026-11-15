@@ -4,7 +4,7 @@ import vm from 'node:vm';
 const rootUrl = new URL('../', import.meta.url);
 const scriptSource = await readFile(new URL('script.js', rootUrl), 'utf8');
 const projectObjectMatch = scriptSource.match(
-  /const projectData = (\{[\s\S]*?\n  \});\n\n  \/\* --- Render project detail page --- \*\//
+  /const projectData = (\{[\s\S]*?\r?\n  \});\r?\n\r?\n  \/\* --- Render project detail page --- \*\//
 );
 
 if (!projectObjectMatch) {
@@ -14,6 +14,7 @@ if (!projectObjectMatch) {
 const projects = vm.runInNewContext(`(${projectObjectMatch[1]})`);
 const slugs = {
   holegame: 'hole-game.html',
+  tacticalweapons: 'tactical-weapons.html',
   communitybot: '4r-community-bot.html',
   trivia: 'multiplayer-trivia.html',
   hideandseek: 'hide-and-seek.html',
