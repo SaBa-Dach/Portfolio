@@ -5,7 +5,6 @@
 Canonical site: https://inbodev.com/
 Scripter portfolio: https://inbodev.com/script
 UI design portfolio: https://inbodev.com/ui
-Services (web work, Luau tutoring, Georgian transcription): https://inbodev.com/services
 Projects: https://inbodev.com/#projects
 Skills: https://inbodev.com/#skills
 Pricing: https://inbodev.com/#pricing
@@ -13,8 +12,6 @@ Verified client reviews: https://inbodev.com/#testimonials
 Contact: https://inbodev.com/#contact
 
 The portfolio includes 12 documented project case studies and a dedicated UI design portfolio covering cartoony & stud style simulator inventory systems, in-game store bundles, HUDs, server controlled combat, multiplayer round systems, data persistence, movement, physics, economy, and progression systems. Each case study includes a demonstration video, technical summary, and technologies used.
-
-Services include React/Next.js frontend builds and fixes, one-on-one Roblox/Luau tutoring, Georgian transcription and SRT/VTT subtitles, and small coding or automation jobs. Pricing starts at $15/hour for tutoring, $20 for web fixes, and $0.75 per audio minute for Georgian transcription. Payment is accepted in USDT, BTC, ETH, Keepz, or Robux for small Roblox tasks; PayPal and revenue share are not accepted.
 
 Primary technologies: Roblox, Luau, UI Design, Rojo, Git, ProfileService, DataStore, RemoteEvents, and server validation.
 
